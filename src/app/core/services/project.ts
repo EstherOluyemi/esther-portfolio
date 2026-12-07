@@ -32,6 +32,24 @@ export class ProjectService {
             liveUrl: 'https://esther-portfolio-tan-six.vercel.app/',
             imageUrl: '/assets/images/portfolio-ss.jpg',
         },
+        {
+            id: 4,
+            title: 'SIDD Pricing Calculator',
+            description: 'A live fee calculator that allows you to pick a plan, enter the transaction amount and count, add VAT, and see the monthly cost.',
+            technology: 'Angular',
+            githubUrl: 'https://github.com/EstherOluyemi/sidd-pricing-calculator',
+            liveUrl: 'https://sidd-pricing-calculator.vercel.app/',
+            imageUrl: '/assets/images/pricing-calc.png',
+        },
+        {
+            id: 5,
+            title: 'Securepay Landing Page',
+            description: 'A modern landing page for Securepay, showcasing their payment solutions and services.',
+            technology: 'Angular',
+            githubUrl: 'https://github.com/EstherOluyemi/sidd-securepay',
+            liveUrl: 'https://sidd-securepay.vercel.app/',
+            imageUrl: '/assets/images/securepay-page.png',
+        },
 
     ];
 }
