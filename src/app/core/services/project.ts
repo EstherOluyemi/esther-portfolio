@@ -50,6 +50,15 @@ export class ProjectService {
             liveUrl: 'https://sidd-securepay.vercel.app/',
             imageUrl: '/assets/images/securepay-page.png',
         },
+        {
+            id: 6,
+            title: 'SIDD referral form',
+            description: 'A multi-step business referral platform that allows users to submit business referrals through a structured, validated form.',
+            technology: 'Angular',
+            githubUrl: 'https://github.com/EstherOluyemi/sidd-referral-form',
+            liveUrl: 'https://sidd-referral-form-3owc.vercel.app/',
+            imageUrl: '/assets/images/referly.png',
+        },
 
     ];
 }
